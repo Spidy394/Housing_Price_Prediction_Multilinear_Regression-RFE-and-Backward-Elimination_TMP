@@ -78,7 +78,7 @@ This is a supervised regression task with a held-out test set, so R², MAE, and 
 
 # Repository Contents
 
-- `Housing_Price_Prediction.ipynb` - complete notebook with EDA, preprocessing, baseline MLR, Backward Elimination, VIF check, RFE, model comparison, residual analysis, and report. Run with `jupyter notebook Housing_Price_Prediction.ipynb`.
+- `analysis.ipynb` - complete notebook with EDA, preprocessing, baseline MLR, Backward Elimination, VIF check, RFE, model comparison, residual analysis, and report. Run with `jupyter notebook analysis.ipynb`.
 - `Housing.csv` - original dataset used for the analysis (545 rows, 13 columns).
 - `README.md` - project overview and summary of findings.
 
